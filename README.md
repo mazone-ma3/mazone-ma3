@@ -6,7 +6,7 @@
 
 ・<A HREF="https://github.com/mazone-ma3/PRJ_SEG">シューティングゲームProject Segreta</A> X68000 FM TOWNS V9968(MSX2++) Pyxel
 
-・<A HREF="https://github.com/mazone-ma3/PRJ_DS1">Puzzle & RPG Project Dragon Sword 1 Remake</A> MSX1 X1 FM77AV PC-8801 PC-9801 FM TOWNS X68000 MZ-1500 C64 AMIGA Pyxel
+・<A HREF="https://github.com/mazone-ma3/PRJ_DS1">Puzzle & RPG Project Dragon Sword 1 Remake</A> MSX1 X1 FM77AV PC-8801 PC-9801 FM TOWNS X68000 MZ-1500 C64 AMIGA MZ-2500 Pyxel
 
 ・<A HREF="https://github.com/mazone-ma3/PRJ_PLUS">シューティングゲーム作成実験3 plustaker2</A> AMIGA C64 MSX1 X68000 FM TOWNS MSX2 PC-88VA PC-8801mkIISR X1 FM77AV Pyxel
 
