@@ -2,7 +2,7 @@
 
 ・<A HREF="https://github.com/mazone-ma3/py">Python/Pyxel置き場</A>
 
-・<A HREF="https://github.com/mazone-ma3/PRJ_YOKO">横スクロールシューティング(Side-scrolling shooting game) test</A> X68000 FM TOWNS V9968(MSX2++) MSX2 Direct2D(Windows) Pyxel raylib(GCC Emscripten VC# Go Python PHP Rust) JavaScript
+・<A HREF="https://github.com/mazone-ma3/PRJ_YOKO">横スクロールシューティング(Side-scrolling shooting game) test</A> MSX1 X68000 FM TOWNS V9968(MSX2++) MSX2 Direct2D(Windows) Pyxel raylib(GCC Emscripten VC# Go Python PHP Rust) JavaScript
 
 ・<A HREF="https://github.com/mazone-ma3/PRJ_SEG">シューティングゲームProject Segreta</A> X68000 FM TOWNS V9968(MSX2++) Pyxel
 
