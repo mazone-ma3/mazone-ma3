@@ -20,7 +20,7 @@
 
 ・<A HREF="https://github.com/mazone-ma3/TOOL">各種ツール置き場</A> BMPC BMPSC CHR GDC2 MUCOMTEST MSXLIST BMPTOOLS(MSX/PC-98) BIN2HEADER CHECK etc.
 
-・<A HREF="https://github.com/mazone-ma3/FM2">FM音源サウンドドライバ制作実験</A> PC-8801 X1 MSX PC-88VA X68000 FM TONWS PC/AT
+・<A HREF="https://github.com/mazone-ma3/FM2">FM音源サウンドドライバ制作実験</A> PC-8801 X1 MSX PC-88VA X68000 FM TOWNS PC/AT
 
 ・<A HREF="https://github.com/mazone-ma3/IPL-TEST">IPL起動実験</A> X68000 MSX PC-9801 PC-8801 X1 FM-7/77AV
 
