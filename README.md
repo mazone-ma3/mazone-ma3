@@ -2,6 +2,8 @@
 
 ・<A HREF="https://github.com/mazone-ma3/py">Python/Pyxel置き場</A>
 
+・<A HREF="https://github.com/mazone-ma3/FMDRV3">FMサウンドドライバ開発</A> PC-9801 X68000
+
 ・<A HREF="https://github.com/mazone-ma3/PSG2">PSG/SSG/SIDサウンドドライバ開発</A> MSX FM-7/77AV C64 PC-9801
 
 ・<A HREF="https://github.com/mazone-ma3/PRJ_YOKO">横スクロールシューティング(Side-scrolling shooting game) test</A> MSX1 X68000 FM TOWNS V9968(MSX2++) MSX2 Direct2D(Windows) Pyxel raylib(GCC Emscripten VC# Go Python PHP Rust) JavaScript
