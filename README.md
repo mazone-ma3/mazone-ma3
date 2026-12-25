@@ -2,7 +2,7 @@
 
 ・<A HREF="https://github.com/mazone-ma3/py">Python/Pyxel置き場</A>
 
-・<A HREF="https://github.com/mazone-ma3/FMDRV3">FMサウンドドライバ開発</A> PC-9801 X68000 FM TOWNS
+・<A HREF="https://github.com/mazone-ma3/FMDRV3">FMサウンドドライバ開発</A> PC-9801 X68000 FM TOWNS MSX
 
 ・<A HREF="https://github.com/mazone-ma3/PSG2">PSG/SSG/SIDサウンドドライバ開発</A> MSX FM-7/77AV C64 PC-9801 PC-8801 X1
 
